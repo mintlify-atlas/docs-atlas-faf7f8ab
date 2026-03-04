@@ -1,0 +1,130 @@
+{
+  "projectType": "saas",
+  "projectName": "WAL",
+  "projectDescription": "Location-based social network for iOS and Android built with React Native and Expo.",
+  "theme": "almond",
+  "primaryColor": "#94cb04",
+  "lightColor": "#545454",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/location-feeds",
+              "features/live-streaming",
+              "features/messaging",
+              "features/camera-capture",
+              "features/spaces"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment-setup",
+              "configuration/supabase",
+              "configuration/backend-server",
+              "configuration/authentication"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/project-structure",
+              "development/routing",
+              "development/state-management",
+              "development/api-integration",
+              "development/styling"
+            ]
+          },
+          {
+            "group": "Platform Guides",
+            "pages": [
+              "platform/ios",
+              "platform/android",
+              "platform/permissions"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Components",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "components/overview"
+            ]
+          },
+          {
+            "group": "UI Components",
+            "pages": [
+              "components/authentication",
+              "components/camera",
+              "components/chat",
+              "components/location",
+              "components/media"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Hooks",
+            "pages": [
+              "api/hooks/authentication",
+              "api/hooks/location",
+              "api/hooks/messaging",
+              "api/hooks/media"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "api/utilities/navigation",
+              "api/utilities/styling",
+              "api/utilities/validation"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Location-based content feeds with geofencing",
+    "Live streaming and video recording with camera integration",
+    "Real-time messaging with end-to-end encryption",
+    "Spaces for scheduled audio/video events",
+    "Contact syncing and friend discovery",
+    "Multi-language support (English, French, Georgian)",
+    "Push notifications with native extensions",
+    "Media compression and sharing"
+  ],
+  "publicApiSurface": [
+    "useAuth - Authentication state and methods",
+    "useLocation - Location tracking and geofencing",
+    "useFeed - Location feed data management",
+    "useMessageRoom - Chat room state and messaging",
+    "useGoLive - Live streaming functionality",
+    "useCreateSpace - Space creation and scheduling",
+    "useUploadVideo - Media upload and processing",
+    "apiClient - Backend API client with auto-generated types",
+    "useLocationSession - User presence in locations",
+    "useFriendRequests - Friend request management",
+    "useBlockUser - User blocking functionality",
+    "useCommentReactions - Comment interaction features"
+  ]
+}
